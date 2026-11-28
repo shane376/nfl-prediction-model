@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "generated_at": "2026-11-28T04:49:12.660666+00:00",
+  "generated_at": "2026-11-28T14:09:27.159284+00:00",
   "source": {
     "source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "fetched_at": "2026-11-28T04:49:07.527520+00:00",
+    "fetched_at": "2026-11-28T14:09:23.336142+00:00",
     "error": null,
     "stale": false,
     "offline": false
@@ -296,7 +296,7 @@
       "missing_past_authentic": 0,
       "missing_future_authentic": 0,
       "missing_retrospective_backtests": 0,
-      "awaiting_result_embargo": 1,
+      "awaiting_result_embargo": 0,
       "missing_results_after_kickoff": 0,
       "missing_kickoff": 0,
       "games_missing_required_data": 0
@@ -443,35 +443,35 @@
     "missing_past_authentic": 121,
     "missing_future_authentic": 92,
     "missing_retrospective_backtests": 0,
-    "awaiting_result_embargo": 1,
+    "awaiting_result_embargo": 0,
     "missing_results_after_kickoff": 0,
     "missing_kickoff": 0,
     "games_missing_required_data": 0
   },
   "recorded": {
     "summary": {
-      "games": 46,
-      "accuracy": 0.7391304347826086,
-      "log_loss": 0.6022742304634042,
-      "brier": 0.20576019413741786,
+      "games": 47,
+      "accuracy": 0.7446808510638298,
+      "log_loss": 0.6030490124656378,
+      "brier": 0.20612272080789049,
       "calibration": {
         "predicted": [
           0.36967400394180844,
-          0.49919597849609304,
+          0.5002622076588668,
           0.6562004593350463
         ],
         "observed": [
           0.3333333333333333,
-          0.38461538461538464,
+          0.4074074074074074,
           0.7857142857142857
         ]
       },
       "records": 59,
-      "correct": 34,
+      "correct": 35,
       "incorrect": 12,
       "ties": 0,
       "unavailable": 0,
-      "home_baseline_accuracy": 0.5
+      "home_baseline_accuracy": 0.5106382978723404
     },
     "weekly": [
       {
@@ -641,18 +641,18 @@
       },
       {
         "week": 12,
-        "games": 4,
-        "accuracy": 0.5,
-        "log_loss": 0.7220953900760233,
-        "brier": 0.2637801683528234,
+        "games": 5,
+        "accuracy": 0.6,
+        "log_loss": 0.7054141089744952,
+        "brier": 0.2555839242121847,
         "records": 16,
-        "correct": 2,
+        "correct": 3,
         "incorrect": 2,
         "ties": 0,
         "unavailable": 0,
-        "home_baseline_accuracy": 0.5,
-        "cumulative_accuracy": 0.7391304347826086,
-        "cumulative_games": 46
+        "home_baseline_accuracy": 0.6,
+        "cumulative_accuracy": 0.7446808510638298,
+        "cumulative_games": 47
       },
       {
         "week": 13,
@@ -666,8 +666,8 @@
         "ties": 0,
         "unavailable": 0,
         "home_baseline_accuracy": null,
-        "cumulative_accuracy": 0.7391304347826086,
-        "cumulative_games": 46
+        "cumulative_accuracy": 0.7446808510638298,
+        "cumulative_games": 47
       },
       {
         "week": 14,
@@ -681,8 +681,8 @@
         "ties": 0,
         "unavailable": 0,
         "home_baseline_accuracy": null,
-        "cumulative_accuracy": 0.7391304347826086,
-        "cumulative_games": 46
+        "cumulative_accuracy": 0.7446808510638298,
+        "cumulative_games": 47
       },
       {
         "week": 15,
@@ -696,8 +696,8 @@
         "ties": 0,
         "unavailable": 0,
         "home_baseline_accuracy": null,
-        "cumulative_accuracy": 0.7391304347826086,
-        "cumulative_games": 46
+        "cumulative_accuracy": 0.7446808510638298,
+        "cumulative_games": 47
       },
       {
         "week": 16,
@@ -711,8 +711,8 @@
         "ties": 0,
         "unavailable": 0,
         "home_baseline_accuracy": null,
-        "cumulative_accuracy": 0.7391304347826086,
-        "cumulative_games": 46
+        "cumulative_accuracy": 0.7446808510638298,
+        "cumulative_games": 47
       },
       {
         "week": 17,
@@ -726,8 +726,8 @@
         "ties": 0,
         "unavailable": 0,
         "home_baseline_accuracy": null,
-        "cumulative_accuracy": 0.7391304347826086,
-        "cumulative_games": 46
+        "cumulative_accuracy": 0.7446808510638298,
+        "cumulative_games": 47
       },
       {
         "week": 18,
@@ -741,8 +741,8 @@
         "ties": 0,
         "unavailable": 0,
         "home_baseline_accuracy": null,
-        "cumulative_accuracy": 0.7391304347826086,
-        "cumulative_games": 46
+        "cumulative_accuracy": 0.7446808510638298,
+        "cumulative_games": 47
       }
     ]
   },
