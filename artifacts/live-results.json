@@ -1026,9 +1026,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "MIN",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1050,9 +1050,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "HOU",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1218,9 +1218,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "NE",
+    "result": "correct",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -1242,9 +1242,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "CIN",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1266,9 +1266,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "NYG",
+    "result": "correct",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -1290,9 +1290,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "NYJ",
+    "result": "incorrect",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -1338,9 +1338,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "SF",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1362,9 +1362,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "JAX",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1386,9 +1386,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "WAS",
+    "result": "correct",
+    "target": 0,
     "integrity_error": null
   },
   {
