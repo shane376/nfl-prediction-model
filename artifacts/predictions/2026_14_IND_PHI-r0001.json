@@ -1,0 +1,20 @@
+{
+  "season": 2026,
+  "week": 14,
+  "game_id": "2026_14_IND_PHI",
+  "home_team": "PHI",
+  "away_team": "IND",
+  "kickoff": "2026-12-13T18:00:00+00:00",
+  "predicted_winner": "PHI",
+  "home_probability": 0.5696521185876084,
+  "away_probability": 0.43034788141239155,
+  "model_version": "v1A-1aa64cb4b1",
+  "generated_at": "2026-12-07T00:13:30.999422+00:00",
+  "data_cutoff": "2026-12-07T00:13:30.987332+00:00",
+  "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+  "source_freshness": "2026-12-07T00:13:29.579026+00:00",
+  "source_stale": false,
+  "prediction_status": "recorded",
+  "kind": "live",
+  "revision": 1
+}
