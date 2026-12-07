@@ -1458,9 +1458,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "CLE",
+    "result": "incorrect",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1506,9 +1506,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "DET",
+    "result": "correct",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -1530,9 +1530,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "GB",
+    "result": "correct",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -1578,9 +1578,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "CHI",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1626,9 +1626,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "TB",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1698,9 +1698,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "SF",
+    "result": "correct",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -1722,9 +1722,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "TEN",
+    "result": "incorrect",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1742,6 +1742,30 @@
     "data_cutoff": "2026-12-07T00:13:30.932308+00:00",
     "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
     "source_freshness": "2026-12-07T00:13:29.579026+00:00",
+    "source_stale": false,
+    "prediction_status": "recorded",
+    "kind": "live",
+    "revision": 1,
+    "actual": null,
+    "result": "pending",
+    "target": null,
+    "integrity_error": null
+  },
+  {
+    "season": 2026,
+    "week": 14,
+    "game_id": "2026_14_BUF_GB",
+    "home_team": "GB",
+    "away_team": "BUF",
+    "kickoff": "2026-12-14T01:20:00+00:00",
+    "predicted_winner": "BUF",
+    "home_probability": 0.4224124582041628,
+    "away_probability": 0.5775875417958372,
+    "model_version": "v1A-1aa64cb4b1",
+    "generated_at": "2026-12-07T08:00:50.869286+00:00",
+    "data_cutoff": "2026-12-07T08:00:50.845403+00:00",
+    "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+    "source_freshness": "2026-12-07T08:00:49.575126+00:00",
     "source_stale": false,
     "prediction_status": "recorded",
     "kind": "live",
