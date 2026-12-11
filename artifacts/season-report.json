@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-10T08:22:32.157609+00:00",
+  "generated_at": "2026-12-11T02:05:38.031113+00:00",
   "source": {
     "source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "fetched_at": "2026-12-10T08:22:26.242001+00:00",
+    "fetched_at": "2026-12-11T02:05:32.218568+00:00",
     "error": null,
     "stale": false,
     "offline": false
@@ -326,7 +326,7 @@
       "week": 14,
       "scheduled_games": 15,
       "completed_games": 0,
-      "scheduled_unplayed": 15,
+      "scheduled_unplayed": 14,
       "ties": 0,
       "postponed": 0,
       "canceled": 0,
@@ -339,9 +339,9 @@
       "missing_future_authentic": 0,
       "missing_retrospective_backtests": 0,
       "awaiting_result_embargo": 0,
-      "missing_results_after_kickoff": 0,
+      "missing_results_after_kickoff": 1,
       "missing_kickoff": 0,
-      "games_missing_required_data": 0
+      "games_missing_required_data": 1
     },
     {
       "week": 15,
@@ -351,13 +351,13 @@
       "ties": 0,
       "postponed": 0,
       "canceled": 0,
-      "authentic_predictions": 0,
-      "valid_authentic_predictions": 0,
+      "authentic_predictions": 1,
+      "valid_authentic_predictions": 1,
       "retrospective_predictions": 0,
       "valid_retrospective_predictions": 0,
-      "missing_authentic_predictions": 16,
+      "missing_authentic_predictions": 15,
       "missing_past_authentic": 0,
-      "missing_future_authentic": 16,
+      "missing_future_authentic": 15,
       "missing_retrospective_backtests": 0,
       "awaiting_result_embargo": 0,
       "missing_results_after_kickoff": 0,
@@ -431,22 +431,22 @@
   "coverage_totals": {
     "scheduled_games": 272,
     "completed_games": 193,
-    "scheduled_unplayed": 79,
+    "scheduled_unplayed": 78,
     "ties": 1,
     "postponed": 0,
     "canceled": 0,
-    "authentic_predictions": 87,
-    "valid_authentic_predictions": 87,
+    "authentic_predictions": 88,
+    "valid_authentic_predictions": 88,
     "retrospective_predictions": 121,
     "valid_retrospective_predictions": 121,
-    "missing_authentic_predictions": 185,
+    "missing_authentic_predictions": 184,
     "missing_past_authentic": 121,
-    "missing_future_authentic": 64,
+    "missing_future_authentic": 63,
     "missing_retrospective_backtests": 0,
     "awaiting_result_embargo": 0,
-    "missing_results_after_kickoff": 0,
+    "missing_results_after_kickoff": 1,
     "missing_kickoff": 0,
-    "games_missing_required_data": 0
+    "games_missing_required_data": 1
   },
   "recorded": {
     "summary": {
@@ -466,7 +466,7 @@
           0.8636363636363636
         ]
       },
-      "records": 87,
+      "records": 88,
       "correct": 53,
       "incorrect": 19,
       "ties": 0,
@@ -690,7 +690,7 @@
         "accuracy": null,
         "log_loss": null,
         "brier": null,
-        "records": 0,
+        "records": 1,
         "correct": 0,
         "incorrect": 0,
         "ties": 0,
