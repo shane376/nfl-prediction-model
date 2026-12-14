@@ -1746,9 +1746,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "CLE",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1770,9 +1770,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "BUF",
+    "result": "correct",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -1794,9 +1794,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "CHI",
+    "result": "correct",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -1818,9 +1818,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "DEN",
+    "result": "correct",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -1842,9 +1842,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "WAS",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1866,9 +1866,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "IND",
+    "result": "incorrect",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -1890,9 +1890,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "CIN",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1914,9 +1914,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "LAC",
+    "result": "incorrect",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -1938,9 +1938,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "SF",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -1986,9 +1986,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "CAR",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -2010,9 +2010,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "SEA",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -2058,9 +2058,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "TB",
+    "result": "incorrect",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -2082,9 +2082,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "DET",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
