@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-20T06:10:57.990378+00:00",
+  "generated_at": "2026-12-20T12:06:20.884678+00:00",
   "source": {
     "source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "fetched_at": "2026-12-20T06:10:53.627915+00:00",
+    "fetched_at": "2026-12-20T12:06:15.146855+00:00",
     "error": null,
     "stale": false,
     "offline": false
@@ -359,7 +359,7 @@
       "missing_past_authentic": 0,
       "missing_future_authentic": 0,
       "missing_retrospective_backtests": 0,
-      "awaiting_result_embargo": 2,
+      "awaiting_result_embargo": 1,
       "missing_results_after_kickoff": 0,
       "missing_kickoff": 0,
       "games_missing_required_data": 0
@@ -443,35 +443,35 @@
     "missing_past_authentic": 121,
     "missing_future_authentic": 42,
     "missing_retrospective_backtests": 0,
-    "awaiting_result_embargo": 2,
+    "awaiting_result_embargo": 1,
     "missing_results_after_kickoff": 0,
     "missing_kickoff": 0,
     "games_missing_required_data": 0
   },
   "recorded": {
     "summary": {
-      "games": 88,
-      "accuracy": 0.75,
-      "log_loss": 0.5955965617729613,
-      "brier": 0.2028313105854105,
+      "games": 89,
+      "accuracy": 0.7528089887640449,
+      "log_loss": 0.5949817726446384,
+      "brier": 0.2025132869207061,
       "calibration": {
         "predicted": [
           0.35930958920918266,
-          0.5003060552878118,
+          0.4987187183067909,
           0.6582801610348953
         ],
         "observed": [
           0.3,
-          0.4117647058823529,
+          0.40384615384615385,
           0.8518518518518519
         ]
       },
       "records": 109,
-      "correct": 66,
+      "correct": 67,
       "incorrect": 22,
       "ties": 0,
       "unavailable": 0,
-      "home_baseline_accuracy": 0.5340909090909091
+      "home_baseline_accuracy": 0.5280898876404494
     },
     "weekly": [
       {
@@ -686,18 +686,18 @@
       },
       {
         "week": 15,
-        "games": 1,
+        "games": 2,
         "accuracy": 1.0,
-        "log_loss": 0.31776344711321636,
-        "brier": 0.07410649128803552,
+        "log_loss": 0.4293218882327174,
+        "brier": 0.12431684785737718,
         "records": 16,
-        "correct": 1,
+        "correct": 2,
         "incorrect": 0,
         "ties": 0,
         "unavailable": 0,
         "home_baseline_accuracy": 0.0,
-        "cumulative_accuracy": 0.75,
-        "cumulative_games": 88
+        "cumulative_accuracy": 0.7528089887640449,
+        "cumulative_games": 89
       },
       {
         "week": 16,
@@ -711,8 +711,8 @@
         "ties": 0,
         "unavailable": 0,
         "home_baseline_accuracy": null,
-        "cumulative_accuracy": 0.75,
-        "cumulative_games": 88
+        "cumulative_accuracy": 0.7528089887640449,
+        "cumulative_games": 89
       },
       {
         "week": 17,
@@ -726,8 +726,8 @@
         "ties": 0,
         "unavailable": 0,
         "home_baseline_accuracy": null,
-        "cumulative_accuracy": 0.75,
-        "cumulative_games": 88
+        "cumulative_accuracy": 0.7528089887640449,
+        "cumulative_games": 89
       },
       {
         "week": 18,
@@ -741,8 +741,8 @@
         "ties": 0,
         "unavailable": 0,
         "home_baseline_accuracy": null,
-        "cumulative_accuracy": 0.75,
-        "cumulative_games": 88
+        "cumulative_accuracy": 0.7528089887640449,
+        "cumulative_games": 89
       }
     ]
   },
