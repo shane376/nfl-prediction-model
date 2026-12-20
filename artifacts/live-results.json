@@ -2590,5 +2590,29 @@
     "result": "pending",
     "target": null,
     "integrity_error": null
+  },
+  {
+    "season": 2026,
+    "week": 16,
+    "game_id": "2026_16_WAS_MIN",
+    "home_team": "MIN",
+    "away_team": "WAS",
+    "kickoff": "2026-12-27T01:00:00+00:00",
+    "predicted_winner": "MIN",
+    "home_probability": 0.6239670823186255,
+    "away_probability": 0.3760329176813745,
+    "model_version": "v1A-1aa64cb4b1",
+    "generated_at": "2026-12-20T06:10:54.735103+00:00",
+    "data_cutoff": "2026-12-20T06:10:54.716462+00:00",
+    "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+    "source_freshness": "2026-12-20T06:10:53.627915+00:00",
+    "source_stale": false,
+    "prediction_status": "recorded",
+    "kind": "live",
+    "revision": 1,
+    "actual": null,
+    "result": "pending",
+    "target": null,
+    "integrity_error": null
   }
 ]
