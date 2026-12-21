@@ -48,7 +48,7 @@ def reconstructed_results(games, store_path, retro_modified, archive_modified):
 st.html(Path(__file__).with_name("style.css"))
 header = st.container(horizontal=True, vertical_alignment="center", gap="small")
 header.markdown("### Gridiron Lab", width="content")
-header.caption("2026 NFL", width="content")
+header.caption("NFL  /  2026 regular season", width="content")
 try:
     schedule_path = STORE / "games.csv"
     metadata_path = STORE / "source.json"
@@ -158,6 +158,15 @@ def clear_weekly_filters():
 
 
 if view == "Weekly forecasts":
+    season_summary = score_records(results)
+    if season_summary["games"]:
+        record = f"{season_summary['correct']}–{season_summary['incorrect']}"
+        st.html(f"""<div class="gl-summary">
+            <div>Recorded pregame picks <strong>{record}</strong></div>
+            <div>Season accuracy <strong>{season_summary['accuracy']:.1%}</strong></div>
+            <div>Graded games <strong>{season_summary['games']}</strong></div>
+        </div>""")
+    st.caption(f"Schedule updated {status['refresh']} · Kickoffs in Eastern time · Backtests and estimates excluded from record")
     week_filter = None if week == "All weeks" else week
     selected = filter_matchups(rows, week=week_filter)
     heading = "All weeks" if week_filter is None else f"Week {week}"

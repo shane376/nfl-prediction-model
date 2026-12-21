@@ -1,0 +1,20 @@
+{
+  "season": 2026,
+  "week": 14,
+  "game_id": "2026_14_HOU_WAS",
+  "home_team": "WAS",
+  "away_team": "HOU",
+  "kickoff": "2026-12-13T18:00:00+00:00",
+  "predicted_winner": "WAS",
+  "home_probability": 0.5138638261043491,
+  "away_probability": 0.4861361738956509,
+  "model_version": "v1A-1aa64cb4b1",
+  "generated_at": "2026-12-07T00:13:31.012922+00:00",
+  "data_cutoff": "2026-12-07T00:13:31.000967+00:00",
+  "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+  "source_freshness": "2026-12-07T00:13:29.579026+00:00",
+  "source_stale": false,
+  "prediction_status": "recorded",
+  "kind": "live",
+  "revision": 1
+}

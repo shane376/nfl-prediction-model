@@ -1,0 +1,20 @@
+{
+  "season": 2026,
+  "week": 13,
+  "game_id": "2026_13_GB_NO",
+  "home_team": "NO",
+  "away_team": "GB",
+  "kickoff": "2026-12-06T18:00:00+00:00",
+  "predicted_winner": "GB",
+  "home_probability": 0.47783332980778404,
+  "away_probability": 0.522166670192216,
+  "model_version": "v1A-1aa64cb4b1",
+  "generated_at": "2026-11-29T20:29:15.752909+00:00",
+  "data_cutoff": "2026-11-29T20:29:15.744752+00:00",
+  "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+  "source_freshness": "2026-11-29T20:29:14.706381+00:00",
+  "source_stale": false,
+  "prediction_status": "recorded",
+  "kind": "live",
+  "revision": 1
+}
