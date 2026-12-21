@@ -1,0 +1,20 @@
+{
+  "season": 2026,
+  "week": 16,
+  "game_id": "2026_16_TEN_LV",
+  "home_team": "LV",
+  "away_team": "TEN",
+  "kickoff": "2026-12-27T21:05:00+00:00",
+  "predicted_winner": "LV",
+  "home_probability": 0.6000254859432053,
+  "away_probability": 0.39997451405679474,
+  "model_version": "v1A-1aa64cb4b1",
+  "generated_at": "2026-12-21T00:26:57.575365+00:00",
+  "data_cutoff": "2026-12-21T00:26:57.556292+00:00",
+  "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+  "source_freshness": "2026-12-21T00:26:56.462975+00:00",
+  "source_stale": false,
+  "prediction_status": "recorded",
+  "kind": "live",
+  "revision": 1
+}
