@@ -1,4 +1,12 @@
-# NFL prediction model · 2026 dashboard
+# Gridiron Lab · NFL 2026
+
+## Portable scoreboard
+
+Run `python -m scripts.scoreboard GridironLab.html` from the repository root and open the HTML in a browser. No server or external assets are required. Select a team for its full schedule or sort a week by confidence. The timestamp identifies the embedded snapshot. Rebuild after evaluating updated predictions. The scheduled refresh also provides the page as a downloadable workflow artifact.
+
+The December 21 snapshot includes 75 correct and 26 incorrect first recorded picks (74.3%). These 101 decisions cover only part of the season. The frozen 2025 holdout is reported separately below.
+
+## Research dashboard
 
 Local Streamlit dashboard built on the existing V1 logistic regression models. Represents the entire 2026 regular season with real nflverse schedules, saved pregame probabilities, separate 2026 retrospective backtests, a separate 2025 holdout, and persistent prediction history. No retraining or prediction writes occur on dashboard page loads.
 
@@ -87,7 +95,7 @@ The dashboard uses the same pure reconciliation function to compute live results
 
 Team statistics reset each season. Without prior games, win percentage=.5 and scoring/streak values=0, matching the legacy convention. Ties count as half wins and reset streaks. A game's own outcome never enters its features. The source has no completion timestamp, so scores become feature-eligible **12 hours after kickoff** and only if present in the loaded snapshot. This conservative embargo deliberately omits some recent finished games. Historical backtests assume final scores were known after that embargo; they use the latest final values, including any later corrections, and are not an archive of historically fetched snapshots. Exceptional games lasting over 12 hours cannot be precisely reconstructed from this source. The dashboard states this limitation.
 
-## Evaluation (snapshot fetched November 5, 2026)
+## Historical baseline · November 5, 2026
 
 271 non-tied 2025 holdout games:
 

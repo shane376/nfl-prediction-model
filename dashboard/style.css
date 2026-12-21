@@ -27,3 +27,11 @@
   .gl-result { grid-column: 2; }
   .gl-forecast { grid-column: 2; }
 }
+.gl-summary {
+  display:flex; flex-wrap:wrap; gap:1rem; justify-content:space-between;
+  padding:1.2rem 5%; background:linear-gradient(112deg,#103e36,#112331);
+  border:1px solid #25524c; border-radius:1rem; color:#cadfdc;
+  font-size:.85rem; font-weight:600;
+}
+.gl-summary strong { display:block; font-size:1.9rem; color:#baffce; font-variant-numeric:tabular-nums; }
+.gl-headline { border-top:1px solid #283747; padding-top:.55rem; color:#c1f5de; }

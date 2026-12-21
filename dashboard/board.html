@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gridiron Lab · NFL 2026</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#eff2ee;color:#122c27;font:16px Arial,sans-serif}
+main{width:min(1120px,93%);margin:auto}
+header,section,nav,aside,.line,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}
+header{padding:23px 0;font-weight:900;font-size:22px;letter-spacing:-1px}
+small,aside,footer{font:bold 11px monospace;letter-spacing:1px;text-transform:uppercase}
+small,aside{color:#52675f}
+i{display:inline-block;background:#147450;transform:skew(-20deg);width:6px;height:17px;box-shadow:9px 0 #147450,18px 0 #147450;margin:0 28px 0 4px}
+section{background:#092e28;color:white;border-radius:20px;padding:32px 4%;position:relative;overflow:hidden;flex-wrap:wrap}
+svg{position:absolute;height:100%;left:38%;opacity:.21;transform:rotate(-18deg) scale(1.6)}
+section div{position:relative}
+section small{color:#bcf889}
+h1{font-size:clamp(34px,4vw,54px);letter-spacing:-2px;margin:9px 0}
+section span{font-size:13px;color:#c6ded7}
+section strong{display:block;font-size:36px;letter-spacing:-1px;margin:7px 0}
+nav{margin:26px 0 16px;flex-wrap:wrap}
+select,button{font:bold 14px Arial;border:1px solid #cfdad4;background:white;border-radius:9px;padding:11px;color:inherit;cursor:pointer;max-width:100%}
+button:hover,select:hover{border-color:#157755}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(325px,100%),1fr));gap:15px}
+article{padding:20px;border:1px solid #dce4df;border-radius:15px;background:white;box-shadow:0 3px 7px #18332305}
+aside{margin-bottom:19px}
+.line{font-size:18px;font-weight:bold;margin:11px 0}
+.line span{margin-right:auto}
+.line b{width:42px;text-align:center;background:#eef2ef;font:700 13px monospace;padding:7px 0;border-radius:6px}
+.line b.pick{background:#c3f593;color:#113c29}
+em{font:normal 14px monospace;color:#52675f}
+.line strong{min-width:25px;text-align:right}
+.bar{background:#ccd8d2;border-radius:8px;margin:17px 0 13px;overflow:hidden;height:6px}
+.bar div{height:100%;background:#16865f}
+footer{letter-spacing:.3px;color:#375149}
+.correct{color:#08744a}.incorrect{color:#ac4026}
+p{font-size:13px;line-height:1.6;color:#51655f;margin:24px 0}
+@media(max-width:700px){section div:first-of-type{width:100%}svg{left:60%}section{padding:23px}section strong{font-size:28px}header small{font-size:10px}nav{gap:6px}select{flex:auto;min-width:0}nav small{width:100%}}
+</style>
+<main>
+<header><div><i></i>Gridiron Lab</div><small>NFL / 2026</small></header>
+<section>
+<svg viewBox="0 0 250 200" aria-hidden="true"><defs><pattern id="field" width="50" height="200" patternUnits="userSpaceOnUse"><path d="M1 0V200" stroke="white"/><path d="M0 80H50M0 120H50" stroke="white" stroke-width="7" stroke-dasharray="1 9"/></pattern></defs><rect width="250" height="200" fill="url(#field)"/><path d="M12 170Q85 180 125 50l-15 12m15-12 5 19" fill="none" stroke="#b9ff86" stroke-width="3"/></svg>
+<div><small>2026 regular season</small><h1>Game forecasts</h1><span id="stamp"></span></div>
+<div><small>Pick record</small><strong id="record"></strong><span>Season wins & losses</span></div>
+<div><small>Accuracy</small><strong id="accuracy"></strong><span id="graded"></span></div>
+</section>
+<nav><select id="week" aria-label="Week"><option value="">All weeks</option></select>
+<select id="team" aria-label="Team"><option value="">All teams</option></select>
+<select id="sort" aria-label="Sort"><option>Upcoming first</option><option>Kickoff</option><option>Highest confidence</option></select>
+<button id="reset">Reset</button><small id="count" aria-live="polite"></small></nav>
+<div id="cards"></div>
+<p>All times Eastern · Away team listed first. The green bar shows the model’s win probability for its pick. Only the first verified pregame pick counts toward season accuracy. Ties, ungraded games and backtests are excluded. Scores reflect the nflverse snapshot shown above.</p>
+</main>
+<script>
+const {games,names,fetched}=/*DATA*/;
+const el=id=>document.getElementById(id);
+const week=el('week'),team=el('team'),sort=el('sort');
+const wins=games.filter(g=>g.result==='correct').length;
+const losses=games.filter(g=>g.result==='incorrect').length;
+const pct=p=>(100*p).toFixed(1)+'%';
+const total=wins+losses;
+el('record').textContent=wins+'–'+losses;
+el('graded').textContent=total+' graded picks';
+el('accuracy').textContent=total?pct(wins/total):'—';
+const eastern={timeZone:'America/New_York'};
+el('stamp').textContent='Snapshot · '+new Date(fetched).toLocaleString('en-US',{...eastern,month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' ET';
+for(let i=1;i<=18;i++) week.add(new Option('Week '+i,i));
+for(const [id,name] of Object.entries(names)) team.add(new Option(name,id));
+const active=games.find(g=>g.scores.includes(null))?.w??18;
+const confidence=g=>g.pick?Math.max(g.prob,1-g.prob):0;
+function card(g){
+ const final=!g.scores.includes(null);
+ const date=new Date(g.date+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'});
+ const time=/^\d\d:\d\d$/.test(g.time)?new Date('2000-01-01T'+g.time).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'}):'TBD';
+ const lines=g.teams.map((t,i)=>`<div class="line"><b class="${t===g.pick?'pick':''}">${t}</b><span>${names[t].split(' ').pop()}</span><em>${g.pick?pct(i?g.prob:1-g.prob):''}</em><strong>${final?g.scores[i]:'–'}</strong></div>`).join('');
+ return `<article><aside>W${g.w} · ${date}<span>${final?'Final':time}</span></aside>${lines}
+ <div class="bar"><div style="width:${pct(confidence(g))}"></div></div>
+ <footer>${g.pick?'Pick · '+g.pick+' '+pct(confidence(g)):'No recorded pick'}<span class="${g.result}">${g.result||''}</span></footer></article>`;
+}
+function render(){
+ const rows=games.filter(g=>(!week.value||g.w===+week.value)&&(!team.value||g.teams.includes(team.value)));
+ if(!sort.selectedIndex) rows.sort((a,b)=>Number(b.scores.includes(null))-Number(a.scores.includes(null)));
+ if(sort.selectedIndex===2) rows.sort((a,b)=>confidence(b)-confidence(a));
+ el('cards').innerHTML=rows.map(card).join('')||'<p>No games for this team this week. Try All weeks.</p>';
+ el('count').textContent=rows.length+(rows.length===1?' game':' games');
+}
+function reset(){week.value=active;team.value='';sort.selectedIndex=0;render()}
+week.onchange=sort.onchange=render;
+team.onchange=()=>{if(team.value)week.value='';render()};
+el('reset').onclick=reset;
+reset();
+</script></html>
