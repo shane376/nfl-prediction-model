@@ -2106,9 +2106,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "ATL",
+    "result": "incorrect",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -2130,8 +2130,8 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
+    "actual": "TIE",
+    "result": "tie",
     "target": null,
     "integrity_error": null
   },
@@ -2178,9 +2178,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "CAR",
+    "result": "incorrect",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -2202,9 +2202,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "NYG",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -2298,9 +2298,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "TEN",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -2322,9 +2322,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "JAX",
+    "result": "correct",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -2346,9 +2346,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "GB",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -2394,9 +2394,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "NO",
+    "result": "incorrect",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -2630,6 +2630,30 @@
     "data_cutoff": "2026-12-18T02:09:36.540780+00:00",
     "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
     "source_freshness": "2026-12-18T02:09:35.697144+00:00",
+    "source_stale": false,
+    "prediction_status": "recorded",
+    "kind": "live",
+    "revision": 1,
+    "actual": null,
+    "result": "pending",
+    "target": null,
+    "integrity_error": null
+  },
+  {
+    "season": 2026,
+    "week": 16,
+    "game_id": "2026_16_JAX_DAL",
+    "home_team": "DAL",
+    "away_team": "JAX",
+    "kickoff": "2026-12-28T01:20:00+00:00",
+    "predicted_winner": "JAX",
+    "home_probability": 0.414965825423354,
+    "away_probability": 0.5850341745766461,
+    "model_version": "v1A-1aa64cb4b1",
+    "generated_at": "2026-12-21T06:20:22.143891+00:00",
+    "data_cutoff": "2026-12-21T06:20:22.116266+00:00",
+    "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+    "source_freshness": "2026-12-21T06:20:20.670463+00:00",
     "source_stale": false,
     "prediction_status": "recorded",
     "kind": "live",
