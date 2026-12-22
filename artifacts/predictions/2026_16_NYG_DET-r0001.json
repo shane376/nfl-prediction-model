@@ -1,0 +1,20 @@
+{
+  "season": 2026,
+  "week": 16,
+  "game_id": "2026_16_NYG_DET",
+  "home_team": "DET",
+  "away_team": "NYG",
+  "kickoff": "2026-12-29T01:15:00+00:00",
+  "predicted_winner": "DET",
+  "home_probability": 0.6191513850961102,
+  "away_probability": 0.38084861490388977,
+  "model_version": "v1A-1aa64cb4b1",
+  "generated_at": "2026-12-22T03:54:46.891136+00:00",
+  "data_cutoff": "2026-12-22T03:54:46.874031+00:00",
+  "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+  "source_freshness": "2026-12-22T03:54:45.902739+00:00",
+  "source_stale": false,
+  "prediction_status": "recorded",
+  "kind": "live",
+  "revision": 1
+}
