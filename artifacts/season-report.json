@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-23T22:55:03.353183+00:00",
+  "generated_at": "2026-12-24T03:15:03.366372+00:00",
   "source": {
     "source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "fetched_at": "2026-12-23T22:54:58.983638+00:00",
+    "fetched_at": "2026-12-24T03:14:58.713859+00:00",
     "error": null,
     "stale": false,
     "offline": false
