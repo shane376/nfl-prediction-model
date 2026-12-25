@@ -2854,5 +2854,29 @@
     "result": "pending",
     "target": null,
     "integrity_error": null
+  },
+  {
+    "season": 2026,
+    "week": 17,
+    "game_id": "2026_17_BAL_CIN",
+    "home_team": "CIN",
+    "away_team": "BAL",
+    "kickoff": "2027-01-01T01:15:00+00:00",
+    "predicted_winner": "CIN",
+    "home_probability": 0.6506901687062241,
+    "away_probability": 0.3493098312937759,
+    "model_version": "v1A-1aa64cb4b1",
+    "generated_at": "2026-12-25T03:05:48.366989+00:00",
+    "data_cutoff": "2026-12-25T03:05:48.346303+00:00",
+    "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+    "source_freshness": "2026-12-25T03:05:47.201926+00:00",
+    "source_stale": false,
+    "prediction_status": "recorded",
+    "kind": "live",
+    "revision": 1,
+    "actual": null,
+    "result": "pending",
+    "target": null,
+    "integrity_error": null
   }
 ]
