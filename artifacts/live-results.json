@@ -2490,9 +2490,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "NO",
+    "result": "correct",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -2538,9 +2538,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "CAR",
+    "result": "incorrect",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -2586,9 +2586,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "BAL",
+    "result": "incorrect",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -2682,9 +2682,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "LAC",
+    "result": "incorrect",
+    "target": 0,
     "integrity_error": null
   },
   {
@@ -2730,9 +2730,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "NYJ",
+    "result": "incorrect",
+    "target": 1,
     "integrity_error": null
   },
   {
@@ -2802,9 +2802,9 @@
     "prediction_status": "recorded",
     "kind": "live",
     "revision": 1,
-    "actual": null,
-    "result": "pending",
-    "target": null,
+    "actual": "TB",
+    "result": "correct",
+    "target": 0,
     "integrity_error": null
   },
   {
