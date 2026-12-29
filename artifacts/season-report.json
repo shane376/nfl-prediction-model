@@ -1,9 +1,9 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-29T02:59:27.326425+00:00",
+  "generated_at": "2026-12-29T10:54:47.431521+00:00",
   "source": {
     "source": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv",
-    "fetched_at": "2026-12-29T02:59:23.601007+00:00",
+    "fetched_at": "2026-12-29T10:54:41.247360+00:00",
     "error": null,
     "stale": false,
     "offline": false
@@ -367,7 +367,7 @@
     {
       "week": 16,
       "scheduled_games": 16,
-      "completed_games": 15,
+      "completed_games": 16,
       "scheduled_unplayed": 0,
       "ties": 0,
       "postponed": 0,
@@ -380,10 +380,10 @@
       "missing_past_authentic": 0,
       "missing_future_authentic": 0,
       "missing_retrospective_backtests": 0,
-      "awaiting_result_embargo": 0,
-      "missing_results_after_kickoff": 1,
+      "awaiting_result_embargo": 1,
+      "missing_results_after_kickoff": 0,
       "missing_kickoff": 0,
-      "games_missing_required_data": 1
+      "games_missing_required_data": 0
     },
     {
       "week": 17,
@@ -430,7 +430,7 @@
   ],
   "coverage_totals": {
     "scheduled_games": 272,
-    "completed_games": 239,
+    "completed_games": 240,
     "scheduled_unplayed": 32,
     "ties": 2,
     "postponed": 0,
@@ -443,10 +443,10 @@
     "missing_past_authentic": 121,
     "missing_future_authentic": 16,
     "missing_retrospective_backtests": 0,
-    "awaiting_result_embargo": 0,
-    "missing_results_after_kickoff": 1,
+    "awaiting_result_embargo": 1,
+    "missing_results_after_kickoff": 0,
     "missing_kickoff": 0,
-    "games_missing_required_data": 1
+    "games_missing_required_data": 0
   },
   "recorded": {
     "summary": {
