@@ -1,0 +1,20 @@
+{
+  "season": 2026,
+  "week": 13,
+  "game_id": "2026_13_HOU_PIT",
+  "home_team": "PIT",
+  "away_team": "HOU",
+  "kickoff": "2026-12-07T01:20:00+00:00",
+  "predicted_winner": "PIT",
+  "home_probability": 0.5767139837918925,
+  "away_probability": 0.42328601620810746,
+  "model_version": "v1A-1aa64cb4b1",
+  "generated_at": "2026-11-30T02:16:27.975950+00:00",
+  "data_cutoff": "2026-11-30T02:16:27.967148+00:00",
+  "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+  "source_freshness": "2026-11-30T02:16:26.794133+00:00",
+  "source_stale": false,
+  "prediction_status": "recorded",
+  "kind": "live",
+  "revision": 1
+}

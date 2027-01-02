@@ -1,0 +1,20 @@
+{
+  "season": 2026,
+  "week": 15,
+  "game_id": "2026_15_BAL_PIT",
+  "home_team": "PIT",
+  "away_team": "BAL",
+  "kickoff": "2026-12-20T18:00:00+00:00",
+  "predicted_winner": "PIT",
+  "home_probability": 0.6484343539402964,
+  "away_probability": 0.35156564605970364,
+  "model_version": "v1A-1aa64cb4b1",
+  "generated_at": "2026-12-14T05:40:19.404331+00:00",
+  "data_cutoff": "2026-12-14T05:40:19.395017+00:00",
+  "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+  "source_freshness": "2026-12-14T05:40:18.164587+00:00",
+  "source_stale": false,
+  "prediction_status": "recorded",
+  "kind": "live",
+  "revision": 1
+}

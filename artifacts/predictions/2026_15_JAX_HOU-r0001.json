@@ -1,0 +1,20 @@
+{
+  "season": 2026,
+  "week": 15,
+  "game_id": "2026_15_JAX_HOU",
+  "home_team": "HOU",
+  "away_team": "JAX",
+  "kickoff": "2026-12-20T18:00:00+00:00",
+  "predicted_winner": "JAX",
+  "home_probability": 0.45283369171315957,
+  "away_probability": 0.5471663082868404,
+  "model_version": "v1A-1aa64cb4b1",
+  "generated_at": "2026-12-14T05:40:19.352223+00:00",
+  "data_cutoff": "2026-12-14T05:40:19.342856+00:00",
+  "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+  "source_freshness": "2026-12-14T05:40:18.164587+00:00",
+  "source_stale": false,
+  "prediction_status": "recorded",
+  "kind": "live",
+  "revision": 1
+}

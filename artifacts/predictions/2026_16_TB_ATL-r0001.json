@@ -1,0 +1,20 @@
+{
+  "season": 2026,
+  "week": 16,
+  "game_id": "2026_16_TB_ATL",
+  "home_team": "ATL",
+  "away_team": "TB",
+  "kickoff": "2026-12-27T18:00:00+00:00",
+  "predicted_winner": "TB",
+  "home_probability": 0.4632208759981254,
+  "away_probability": 0.5367791240018747,
+  "model_version": "v1A-1aa64cb4b1",
+  "generated_at": "2026-12-20T20:47:24.766716+00:00",
+  "data_cutoff": "2026-12-20T20:47:24.750313+00:00",
+  "training_cutoff": "2026-11-05T21:57:09.561472+00:00",
+  "source_freshness": "2026-12-20T20:47:23.804203+00:00",
+  "source_stale": false,
+  "prediction_status": "recorded",
+  "kind": "live",
+  "revision": 1
+}
